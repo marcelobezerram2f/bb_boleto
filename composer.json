@@ -1,0 +1,40 @@
+{
+     "config": {
+        "secure-https": false,
+        "allow-plugins": {
+            "elendev/composer-push": true
+        }
+    },
+    "name": "criarenet/bb-boleto",
+    "description": "Camada de pagamento por boleto banc\u00e1rio consumindo API BANCO DO BRASIL ",
+    "type": "composer",
+    "require": {
+        "illuminate/support": "*",
+        "guzzlehttp/guzzle": "^7.0.1",
+        "php": ">=7.4",
+        "elendev/composer-push": "^1.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Criarenet\\BBBoleto\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Marcelo Bezerra",
+            "email": "marcelo.bezerra@criarenet.com"
+        }
+    ],
+    "extra": {
+        "push": [
+            {
+                "name": "prod",
+                "url": "https://nexus.durand.com.br/repository/composer/",
+                "username": "criarenet.marcelo",
+                "password": "wMd{qzYjWPxjkdKr",
+                "secure-https": false
+            }
+        ]
+    }
+}
